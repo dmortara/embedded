@@ -1,5 +1,8 @@
 # RTIC ADC on Blue Pill #
 
+* Rust with cargo
+* Cross compiler ```rustup target add thumbv7m-none-eabi```
+
 ## Summary ##
 
 [RTIC](https://rtic.rs/2/book/en/)(Real Time Interrupt-driven Concurrency) provides an execution framework. It
